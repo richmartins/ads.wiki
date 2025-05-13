@@ -161,19 +161,19 @@ Scénarios de test (exemple) :
 
 TDD : Le développement piloté par les tests (TDD) est crucial car il :
 
-• améliore la qualité du code,
-• facilite la maintenance,
-• aide à la conception,
-• sert de documentation
-• protège contre les régressions.
+- Améliore la qualité du code,
+- Facilite la maintenance,
+- Aide à la conception,
+- Sert de documentation
+- Protège contre les régressions.
 
 ![Screenshot 2024-01-29 at 18.43.10.jpg](https://github.com/richmartins/ads/blob/main/img/Screenshot%202024-01-29%20at%2018.43.10.jpg)]
 
 TDD vs autres méthodologies de test:
 
-• BDD : Développement piloté par le comportement.
-• ATDD : Développement piloté par les tests d’acceptation.
-• Test de charge : pratique consistant à simuler l'utilisation ou la charge.
+- BDD : Développement piloté par le comportement.
+- ATDD : Développement piloté par les tests d’acceptation.
+- Test de charge : pratique consistant à simuler l'utilisation ou la charge.
 
 ## Mise en production
 
