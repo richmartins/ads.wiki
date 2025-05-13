@@ -14,7 +14,7 @@ Les **sauvegardes** (ou *backups*) sont un pilier fondamental de la **continuit�
 
 **Objectif :** Reprendre l’activité rapidement et avec un minimum de perte de données.
 
-**Notions clés : RTO et RPO**
+## Notions clés : RTO et RPO
 
 | Terme                                | Définition                                                | Objectif                       |
 | ------------------------------------ | --------------------------------------------------------- | ------------------------------ |
@@ -23,21 +23,23 @@ Les **sauvegardes** (ou *backups*) sont un pilier fondamental de la **continuit�
 
 > Exemple : Un RTO de 2h et un RPO de 1h signifient que l’entreprise doit pouvoir se remettre en service en moins de 2h avec une perte de données de maximum 1h.
 
-**Techniques de sauvegarde**
+## Techniques de sauvegarde
 
 | Technique          | Description                                                                                      | Avantages                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------ |
 | **Complète**       | Toutes les données sont sauvegardées à chaque fois                                               | Facile à restaurer                         |
 | **Incrémentielle** | Sauvegarde uniquement les changements depuis la dernière sauvegarde (complète ou incrémentielle) | Économie d’espace                          |
 | **Différentielle** | Sauvegarde des changements depuis la dernière sauvegarde complète                                | Restauration plus rapide qu’incrémentielle |
-**Technologies de sauvegarde**
+
+## Technologies de sauvegarde
 - **NAS / SAN** : Sauvegarde sur stockage en réseau local
 - **Bandes magnétiques** (*tapes*) : Sauvegarde durable, souvent hors ligne (*air gap*)
 - **Cloud Backup** : Externalisation (ex. : AWS, Azure, Swisscom Cloud)
 - **Images système / snapshots** : Copie exacte d’un système
 - **Site secondaire / mirroring** : Réplication des données à distance
 
-**Méthodes pour identifier ce qu’il faut sauvegarder**
+## Méthodes pour identifier ce qu’il faut sauvegarder
+
 **Analyse de risques**
 - Identifier les **menaces** : cyberattaque, panne, erreur humaine, etc.
 - Évaluer les **impacts** sur l’activité
@@ -51,12 +53,12 @@ Les **sauvegardes** (ou *backups*) sont un pilier fondamental de la **continuit�
 | Importantes | Rapports, documents internes   | Sauvegarde régulière                |
 | Accessoires | Temporaire, logs anciens       | Sauvegarde occasionnelle ou pas     |
 
-**Tester ses sauvegardes (Restore)**
+## Tester ses sauvegardes (Restore)
 
 Sauvegarder **ne suffit pas** : il faut tester les **restaurations** régulièrement !
 - S’assurer que les temps de restauration respectent le **RTO** - Former les équipes aux procédures de **disaster recovery**
 
-**Méthode des 3-2-1**
+## Méthode des 3-2-1
 
 La **règle des 3-2-1** est une stratégie simple et efficace pour une sauvegarde fiable :
 - **3 copies** des données (1 originale + 2 sauvegardes)
@@ -65,7 +67,7 @@ La **règle des 3-2-1** est une stratégie simple et efficace pour une sauvegard
 
 > Cette approche augmente significativement la **résilience** face aux sinistres locaux ou attaques.
 
-**Bonnes pratiques de sauvegarde**
+## Bonnes pratiques de sauvegarde
 
 - Identifier les systèmes critiques via une **analyse de risques**
 - Définir un **RTO / RPO** pour chaque service
