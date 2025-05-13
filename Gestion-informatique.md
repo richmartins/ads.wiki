@@ -1,12 +1,12 @@
-# Gestion informatique
+# Gestion de projet
 
-## Gestion de projet
-
-#### Matrice de risque
+### Matrice de risque
 Pour faire simple, en temps que chef de projet, on devrait faire cette matrice pour toutes prises de décision afin d'évaluer les risques et surtout les périmètres des actions qu'on vaudra entreprendre dans un projet.
 
 ![](https://github.com/richmartins/ads/blob/main/img/Pasted%20image%2020250512150128.png)
-#### Analyse de partie prenante & besoins / exigences
+
+### Analyse de partie prenante & besoins / exigences
+
 Méthodes pour définir les bons parties prenantes :
 
 | Méthode              | Objectif                      |
@@ -28,12 +28,13 @@ Matrice de Mendelow
 
 RACI :
 
-R = Responsible (qui fait ?)
-A = Accountable (qui rend des comptes ?)
-C = Consulted (qui est consulté ?)
-I = Informed (qui est informé ?)
+- R = Responsible (qui fait ?)
+- A = Accountable (qui rend des comptes ?)
+- C = Consulted (qui est consulté ?)
+- I = Informed (qui est informé ?)
 
 Méthodes pour priorisé la liste des besoins / exigence:
+
 - MoSCow
     - Must
     - Should
@@ -43,12 +44,15 @@ Méthodes pour priorisé la liste des besoins / exigence:
 - Matrice des préférence
 - Méthode des 100 points
 - Matrice de Wiegers
-#### Analyse d'opportunité
+
+### Analyse d'opportunité
+
 L’analyse d’opportunité consiste à évaluer si une idée, un projet ou une amélioration potentielle mérite d’être poursuivie, en prenant en compte à la fois les bénéfices attendus, les ressources nécessaires, les risques associés et la cohérence stratégique.
 
 Deux outils très utilisés dans cette phase sont l’analyse **SWOT** et la **Balanced Scorecard (BSC)**.
 
 **Analyse SWOT**
+
 L’analyse SWOT (Strengths, Weaknesses, Opportunities, Threats) permet d’établir une vue synthétique **interne et externe** d’un projet ou d’une organisation. Elle est particulièrement utile pour cadrer un projet, identifier ses leviers de réussite ou ses fragilités.
 
 | Interne                                                                                                  | Externe                                                                                                               |
@@ -72,7 +76,7 @@ La **Balanced Scorecard** est une méthode de pilotage stratégique développée
 
 L’analyse d’opportunité, bien menée, permet de **transformer une idée en projet structuré**, avec des arguments clairs, des indicateurs mesurables, et une vision stratégique cohérente.
 
-#### Agile
+### Agile
 
 [agile manifesto](https://agilemanifesto.org/)
 
@@ -81,13 +85,13 @@ L’analyse d’opportunité, bien menée, permet de **transformer une idée en 
 - Customer collaboration: over contract negotiation
 - Responding to change: over following a plan
 
-##### Scrum
+#### Scrum
 
 ![](https://www.tuleap.org/wp-content/uploads/2020/06/Scrum-process-schema-FR.png)
 
-## Testing
+# Testing
 
-### Fondamental (théorique)
+## Fondamental (théorique)
 Notion principal : Shift left -> prendre en considération les tests dès le début
 
 Méthode général
@@ -169,7 +173,7 @@ Scénarios de test (exemple) :
 	* test la mise à jour d'un utilisateur qui n'existe pas
 	* test la déconnexion
 
-### Applicative (Dev)
+## Applicative (Dev)
 
 TDD : Le développement piloté par les tests (TDD) est crucial car il :
 
@@ -187,7 +191,7 @@ TDD vs autres méthodologies de test:
 - ATDD : Développement piloté par les tests d’acceptation.
 - Test de charge : pratique consistant à simuler l'utilisation ou la charge.
 
-## Mise en production
+# Mise en production
 
 Lorsqu'on parle de mise en production, **la qualité devient un enjeu central**. Cela implique souvent l’intervention d’une équipe dédiée à la **garantie qualité (QA)**, chargée de s'assurer, de manière structurée et méthodique, que les changements apportés lors des mises à jour ont **le moins d’impact négatif possible** sur l’infrastructure et les utilisateurs.
 
@@ -216,6 +220,6 @@ Voici les principaux points que l’on retrouve généralement dans une RFC :
 
 Le but de ces processus n’est pas de freiner l’innovation, mais de permettre une mise en production fiable, où les impacts sont anticipés, les risques contrôlés, et les utilisateurs bien informés. C’est un pilier essentiel de la gestion du cycle de vie des services IT, notamment dans des cadres comme ITIL ou des organisations DevOps matures.
 
-## Data management
+# Data management
 
-## Droit
+# Droit
