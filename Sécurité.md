@@ -23,7 +23,7 @@ Les **sauvegardes** (ou *backups*) sont un pilier fondamental de la **continuit�
 
 > Exemple : Un RTO de 2h et un RPO de 1h signifient que l’entreprise doit pouvoir se remettre en service en moins de 2h avec une perte de données de maximum 1h.
 
-## Techniques de sauvegarde
+## Techniques de sauvegarde
 
 | Technique          | Description                                                                                      | Avantages                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------ |
