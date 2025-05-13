@@ -29,7 +29,7 @@ Objectif : exprimer de manière détaillé les différentes routes ainsi que les
 ## Component Diagram (Diagramme de composants)
 Objectif : exprimer une vue global de l'application ainsi que les points d'interconnexion entre les entités / systèmes
 
-![](https://github.com/richmartins/ads/blob/main/img/component_diagrame_example%201.png.png)
+![](https://github.com/richmartins/ads/blob/main/img/component_diagrame_example.png)
 
 # Abstractions et bonne pratique
 L'abstractions est une bonne pratique en architecture logiciel car elle consiste a modularisé les différentes partie de code qu'on produit. En modularisant une application en facilite les aspects suivants :
