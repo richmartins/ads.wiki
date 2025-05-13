@@ -16,7 +16,9 @@ Méthodes pour définir les bons parties prenantes :
 | Entretiens/ateliers  | Identifier les non-visibles   |
 | Analyse documentaire | Repérage organisationnel      |
 | RACI                 | Définition des rôles          |
+
 Stakeholder Analysis :
+
 - **Identification** : Dressez une liste complète de toutes les personnes, groupes ou organisations qui peuvent influencer ou être influencés par le projet.
 - **Catégorisation** : Classez-les par type (ex. : client, utilisateur final, sponsor, fournisseur, direction, législateur…).
 - **Priorisation** : Utilisez une matrice **pouvoir/intérêt** pour hiérarchiser les parties prenantes.
@@ -24,7 +26,8 @@ Stakeholder Analysis :
 Matrice de Mendelow
 ![](https://github.com/richmartins/ads/blob/main/img/Pasted%20image%2020250512145703.png)
 
-RACI : 
+RACI :
+
 R = Responsible (qui fait ?)
 A = Accountable (qui rend des comptes ?)
 C = Consulted (qui est consulté ?)
