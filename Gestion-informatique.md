@@ -68,15 +68,19 @@ La **Balanced Scorecard** est une méthode de pilotage stratégique développée
 > Le BSC est un excellent outil pour **justifier une décision** face à la direction ou un comité de validation, en montrant que l’analyse ne se limite pas aux chiffres.
 
 L’analyse d’opportunité, bien menée, permet de **transformer une idée en projet structuré**, avec des arguments clairs, des indicateurs mesurables, et une vision stratégique cohérente.
+
 #### Agile
+
 [agile manifesto](https://agilemanifesto.org/)
+
 - Individuals and interactions: over processes and tools
 - Working software: over comprehensive documentation
 - Customer collaboration: over contract negotiation
 - Responding to change: over following a plan
+
 ##### Scrum
 
-![](Screenshot%202025-05-12%20143136.png)
+![](https://www.tuleap.org/wp-content/uploads/2020/06/Scrum-process-schema-FR.png)
 
 ## Testing
 
@@ -84,6 +88,7 @@ L’analyse d’opportunité, bien menée, permet de **transformer une idée en 
 Notion principal : Shift left -> prendre en considération les tests dès le début
 
 Méthode général
+
 - Comprendre le besoin (contexte - domaine - exigences - risques)
 - Fixer les objectifs (critères Qualité - Objectifs de test - objets à tester)
 - Définir l'approche de test (Niveau de Test - techniques / types de test)
@@ -94,9 +99,11 @@ Méthode général
 - Clôture (actions sur incidents - documenter acception - archiver - REX)
 
 **Techniques :**
+
 Les techniques de test sont choisies par rapport à deux critères principaux : 
 
 **L'objet et la phase**
+
 - L'objet : document, logiciel, matériel
 - la phase : conception réalisation acception
 **En fonction de l'objet à tester, le test pourra être dynamique ou statique**
@@ -114,6 +121,7 @@ Modèle en V
 **Autre types de tests** 
 
 **Test de non-régression**
+
 Exécuté tout au long du cycle de vie d'un système, il contrôle suite à une modification du système en cours d'exploitation
 
 "... si ce qui marchait avant marche toujours!"
@@ -122,6 +130,7 @@ Le plus souvent ce sont des tests de boite noire, ils répètent des tests déj�
 Pour un gain de temps, les prévoir lors des premiers tests
 
 **Smoke test (Sanity check)**
+
 Les préliminaires. Ils consistent à chercher rapidement des anomalies critiques. Pas besoin de poursuivre les tests si ces étapes ne sont pas concluantes.
 
 **Evolution et correction**
