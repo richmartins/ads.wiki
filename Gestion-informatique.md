@@ -160,6 +160,7 @@ Scénarios de test (exemple) :
 ### Applicative (Dev)
 
 TDD : Le développement piloté par les tests (TDD) est crucial car il :
+
 • améliore la qualité du code,
 • facilite la maintenance,
 • aide à la conception,
@@ -169,6 +170,7 @@ TDD : Le développement piloté par les tests (TDD) est crucial car il :
 ![Screenshot 2024-01-29 at 18.43.10.jpg](https://github.com/richmartins/ads/blob/main/img/Screenshot%202024-01-29%20at%2018.43.10.jpg)]
 
 TDD vs autres méthodologies de test:
+
 • BDD : Développement piloté par le comportement.
 • ATDD : Développement piloté par les tests d’acceptation.
 • Test de charge : pratique consistant à simuler l'utilisation ou la charge.
@@ -180,6 +182,7 @@ Lorsqu'on parle de mise en production, **la qualité devient un enjeu central**.
 Dans un monde où l’IT est devenu critique pour le bon fonctionnement des entreprises, ces méthodes permettent d’assurer des **transitions maîtrisées**, fiables et sans interruption majeure des services.
 
 Que signifie "mise en production" ? Une mise en production peut prendre plusieurs formes, selon le contexte :
+
 - Mise à jour d’une application interne (ex. : ERP, CRM, outil métier)
 - Mise à jour d’un service tiers (ex. : Microsoft 365, messagerie, outil SaaS)
 - Mise à jour matérielle (ex. : remplacement de serveurs, de commutateurs réseau, d'onduleurs)
