@@ -142,6 +142,85 @@ Doit s'adapter aux besoins du client
 
 # Contrôle d'accès
 
+## Fondamentaux
+
+Le contrôle d'accès regroupe les mécanismes permettant de **déterminer qui peut accéder à quoi, quand et comment**.
+
+| Étape                | Exemples                                 | Description                                        |
+| -------------------- | ---------------------------------------- | -------------------------------------------------- |
+| **Identification**   | Adresse mail, nom d’utilisateur, badge   | Déclaration d’identité de l’utilisateur            |
+| **Authentification** | Mot de passe, certificat, SMS, biométrie | Vérification de cette identité                     |
+| **Autorisation**     | Accès physique, droits SMB, droits NFS   | Attribution des droits selon le rôle ou l'identité |
+
+## Types de contrôle d’accès
+
+| Type              | Description                                                                  |
+| ----------------- | ---------------------------------------------------------------------------- |
+| **Physique**      | Accès aux bâtiments ou équipements (badge, tourniquet, CCTV, sas)            |
+| **Logique**       | Accès aux ressources numériques (base de données, API, systèmes de stockage) |
+| **Administratif** | Règles et procédures (gestion des rôles, approbations, audits, révocations)  |
+
+## Méthodes d’authentification
+
+| Méthode                                                     | Avantages                               | Inconvénients                                            |
+| ----------------------------------------------------------- | --------------------------------------- | -------------------------------------------------------- |
+| **Quelque chose que l’on connaît** <br> (mot de passe, PIN) | Simple, répandu                         | Vulnérable (phishing, vol, bruteforce), mémoire          |
+| **Quelque chose que l’on possède** <br> (token, smartphone) | Plus sûr, unique, résistant au phishing | Perte, coût matériel, interopérabilité                   |
+| **Quelque chose que l’on est** <br> (biométrie)             | Toujours disponible, unique             | Données sensibles, non modifiables, parfois falsifiables |
+
+> Un bon système combine plusieurs facteurs (**MFA**).
+
+## Gestion des privilèges
+
+- **Principe du moindre privilège** : donner à chaque utilisateur uniquement les accès nécessaires
+- **PAM (Privileged Access Management)** : gestion spécifique des comptes à privilèges
+- **Séparation des rôles** : éviter la concentration de pouvoirs critiques
+
+| Modèle d’accès                              | Description                                                    |
+| ------------------------------------------- | -------------------------------------------------------------- |
+| **AD Tier Model (on-premise)**              | Séparation des accès selon la criticité de l'infrastructure    |
+| **Privileged Access Model (hybride/cloud)** | Isolation des rôles d'administration sur les plateformes cloud |
+
+## Mise en œuvre technique
+
+### Normes d'annuaires
+
+| Norme / protocole | Usage                                 |
+| ----------------- | ------------------------------------- |
+| **X.500 / LDAP**  | Normes pour les services d'annuaires  |
+| **LDAP**          | Utilisé pour interroger les annuaires |
+
+### Protocoles AAA
+
+| Protocole    | Remarques                                        |
+| ------------ | ------------------------------------------------ |
+| **RADIUS**   | Authentification réseau courante                 |
+| **DIAMETER** | Évolution de RADIUS, orienté services IP         |
+| **TACACS+**  | Authentification centralisée, souvent côté Cisco |
+
+### Autres protocoles
+
+| Protocole    | Usage                             |
+| ------------ | --------------------------------- |
+| **NTLM**     | Auth. propriétaire Microsoft      |
+| **Kerberos** | Auth. sécurisée basée sur tickets |
+
+## Bonnes pratiques et normes
+
+| Recommandation                      | Description                                        |
+| ----------------------------------- | -------------------------------------------------- |
+| **Revue des accès à privilèges**    | Vérification régulière des accès critiques         |
+| **MFA (authentification multiple)** | Combiner plusieurs facteurs pour sécuriser l'accès |
+| **Normes à suivre**                 | ISO 27001/27002, NIST, OWASP, 18 CSC               |
+
+## Défis et tendances actuelles
+
+| Tendance         | Description                                                         |
+| ---------------- | ------------------------------------------------------------------- |
+| **Zero Trust**   | Ne jamais faire confiance, toujours vérifier (même en interne)      |
+| **Passwordless** | Éliminer les mots de passe, remplacer par des méthodes plus sûres   |
+| **Passkey**      | Méthode d’authentification avec clé publique/privée, conforme FIDO2 |
+
 # Ressources
 - https://owasp.org/www-project-top-ten/
 - https://otx.alienvault.com
