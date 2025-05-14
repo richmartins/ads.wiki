@@ -1,4 +1,13 @@
 # Notion et Jargon
+
+Triade CIA :
+- Confidentialité
+- Intégrité
+- Accessibilité
+
+La sécurité informatique sert que ces 3 objectif soit en tout temps atteint en ce qui concerne les données dans les systèmes d'information.
+
+
 | Termes | Définition                                                                                                                                                                                                                                                                                                                                             |
 | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | CVE    | Common Vulnerabilities and Exposures (CVE) : méthode de référencement des vuln. publiques ainsi que de leur exposition                                                                                                                                                                                                                                 |
