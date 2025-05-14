@@ -31,18 +31,31 @@ Objectif : exprimer une vue global de l'application ainsi que les points d'inter
 
 ![](https://github.com/richmartins/ads/blob/main/img/component_diagrame_example.png)
 
-# Abstractions et bonne pratique
-L'abstractions est une bonne pratique en architecture logiciel car elle consiste a modularisé les différentes partie de code qu'on produit. En modularisant une application en facilite les aspects suivants :
+# Bonne pratique
+
+L'abstractions et la modularisation sont bonnes pratiques en architecture logiciel car elles facilitent les aspects suivants :
 - Flexibilité
 - Maintenabilité
 - Intégration
 - Lisibilité
 Même si ces concepts sont particulièrement utile dans la conception de projet complexe et de grande envergure, les appliquées le plus tôt possible va faire gagner beaucoup de temps, car en simplifiant le code de cette manière on évitera des effets de bord inattendu ainsi.
 
+Abstraite signifie qu'entre chaque interaction entre les différents composants de notre code, chaque composant n'a pas besoin de savoir comment fonction l'autre et vice-versa.
+
+Modularisé signifie séparé le code par fonctionnalité au lieu de tout avoir dans une classe ou fonction.
+
 Une phrase qui revient souvent est : "Divisé pour mieux régner".
+
 ## Inversion Of Control (IoC)
+
+Inversion Of Control est un principe logiciel qui dit qu'un composants qui a besoin d'un notre composant ne s'occupe pas de l'appel ou de le créer mais va plutôt le recevoir par le composants dédié a la gestion de la création de tout les composants. On évite comme ça la création de même composant à plusieurs reprise et facilite la ré-utilisation.
+
 ## Principes SOLID
+
+les principes SOLID est l'acronyme de 5 principes de programmation orienté objet qui vont garantir les bonnes pratiques en début de la section. ces principes sont bien expliqué sur ce [lien](https://www.geeksforgeeks.org/solid-principle-in-programming-understand-with-real-life-examples/)
+
 ## DRY
+
 Do not Repeat Yourself : consiste a faire en sorte que chaque partie / fonction / méthode / classe du code n'a qu'une seul et unique fonctionnalité.
 ## Domain Driven Design
 Domain Driven Design (DDD) est une approche de conception logicielle qui consiste à structurer l’architecture d’une application en fonction du domaine métier qu’elle sert. Elle repose sur une collaboration étroite entre les développeurs et les experts métier pour construire une solution cohérente, compréhensible et évolutive.
