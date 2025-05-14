@@ -222,4 +222,310 @@ Le but de ces processus n’est pas de freiner l’innovation, mais de permettre
 
 # Data management
 
-# Droit
+## Sécurité
+
+- Vulnérabilité : expose à un risque de perte de confidentialité, d'intégrité, de disponibilité et de traçabilité
+- Menace : acte (souvent volontaire) exploitant une vulnérabilité
+- Risque : possibilité qu’un sinistre survienne
+- Non-répudiation : identification de l’auteur et du destinataire des données
+- Disponibilité : accès aux données à un moment donné
+- Confidentialité : accès restreint aux données
+- Intégrité : fiabilité et exactitude des données
+
+## Introduction au data management
+
+Objectifs :
+- Améliorer l'image de l’entreprise
+- Réaliser des gains financiers
+- Garantir la sécurité
+Conformité :
+- Respect du droit et des normes (LPD, RGPD, ISO 27001)
+- Alignement avec la stratégie d’entreprise
+
+## Protection des données
+
+- nLPD > RGPD (en termes de portée suisse)
+- ISO 27001 : système de management de la sécurité de l’information (SMSI)
+- Respect de la sphère privée
+
+## Coûts et efficacité
+
+- Données de qualité = économies stratégiques et opérationnelles
+- Impact direct sur l'efficacité des processus
+
+## Infrastructure ICT
+
+- Importance de comprendre l'organisation pour bien gérer les données
+- Précautions avec le stockage dans le cloud
+
+## Cycle de vie des données
+
+- Création, stockage, utilisation, transmission, archivage, destruction
+
+## Amélioration continue
+
+- PDCA (Plan, Do, Control, Act)
+- Référentiel des données métiers
+- Spécifications de contrôle
+- Indicateurs de suivi
+- Outils : MDM, ETL
+
+## Défauts de définition des données
+
+| Définition    | Description                             |
+| ------------- | --------------------------------------- |
+| Inexacte      | Informations incomplètes ou erronées    |
+| Non conforme  | Non-respect des normes ou législations  |
+| Non contrôlée | Suivi insuffisant, doublons             |
+| Non sécurisée | Failles en confidentialité ou intégrité |
+| Statique      | Données obsolètes                       |
+| Dormante      | Données non partagées ou inutilisées    |
+
+## Métadonnées
+
+- Informations sur les données : titre, auteur, date, format, droits
+- Avantages : sécurité, organisation, recherche, qualité
+- Risques : profilage, obsolescence, complexité
+## Gouvernance des données
+
+- Organisation de la gestion des données
+- Objectifs : agilité, protection des parties prenantes, normes, transparence
+Approche SAFE 4.0 :
+- Gouvernance par processus
+- Évite les silos, spécialiste transversal pour tous
+Processus de surveillance :
+- Définir, aligner, soutenir, évaluer, améliorer
+
+## Alignement stratégique métier
+
+- Pas de modèle universel
+- Classification selon l’organisation et les besoins spécifiques
+Exemples de données : météo, trafic, santé, finance
+Critères de classification :
+- Diversité, contenu, accès, sensibilité, impact
+Recommandations :
+- Accessibilité, protection, criticité, valeur, risque
+
+## Classification des données
+
+- Approche basée sur les risques
+- Données protégées selon leur sensibilité
+- Proportionnalité de la sécurité
+- Rôles et responsabilités définis et validés
+## Qualité des données
+
+- Des directives existent (ex. canton de Vaud)
+
+## Data Lake
+
+- Stockage centralisé sans schéma prédéfini
+- Données de tous types
+- Traitement à la demande
+
+## Norme ISO 25012
+
+- Qualité des données définie par une norme ISO
+- ISO (contraignant) vs ITIL (adaptatif)
+
+## Roue de Deming (PDCA) et ISO 9000
+
+- Vérification : conformité aux exigences spécifiées
+- Validation : conformité aux attentes de l’usage
+Exemples :
+- Vérification : conformité éthique
+- Validation : conformité aux attentes client
+
+## Fonctions d’analyse des données
+
+- Fonctions d’agrégation SQL : calculs statistiques
+- Fonctions de filtrage : extraction ciblée
+- Tableaux croisés dynamiques
+
+## Critères de priorisation des mesures
+
+- Urgence
+- Importance
+- Potentiel de dommage
+- Coût
+
+# Droit ICT
+
+## Sources du droit
+
+- **La loi** : règles générales et impersonnelles
+- **La doctrine** : publications de juristes clarifiant les règles
+- **La jurisprudence** : interprétation des lois par les tribunaux
+- **La coutume** : usages acceptés comme norme, même sans texte
+
+## Types de droit
+
+- International / national
+- Public / privé
+- Impératif / dispositif (ex. garantie légale)
+- Droit constitutionnel, procédural, des contrats, etc.
+
+## Notions clés
+
+- Personne physique vs morale
+- Conditions juridiques : exhaustives ou non
+- Fait juridique : déclenche une conséquence de droit
+- Instances : cantonales (1re, 2e), puis tribunal fédéral (3e)
+
+## Droit des contrats
+
+Un contrat naît d’une **offre acceptée**. Il peut être :
+- **Contrat d’entreprise (art. 363ss CO)** : obligation de résultat
+- **Contrat de mandat (art. 394ss CO)** : obligation de moyens
+
+### Contrats liés aux TIC
+
+- **Développement spécifique** : contrat d’entreprise (avec cahier des charges, clause de réception, etc.)
+- **Intégration de systèmes** : matériel + logiciels dans un système existant
+- **Infogérance** : services IT (cloud, helpdesk). Clauses : SLA, réversibilité, pénale, données, for juridique
+- **SaaS** : contrat de licence (innomé). Attention à la sécurité et la réversibilité
+- **Conditions générales** : applicables si elles sont accessibles, comprises et non abusives
+## Droit du travail
+### Obligations de l’employeur
+
+- Salaire, outils, sécurité, cotisations, organisation du temps, certificat de travail
+
+### Obligations de l’employé
+
+- Exécution des tâches (obligation de moyens)
+- Devoir de loyauté, discrétion, restitution, heures supplémentaires
+
+### Fin de contrat
+
+- CDD : expiration
+- CDI : préavis, faute grave, faillite, licenciement collectif
+- Interdiction de licenciement durant incapacité, grossesse, service militaire
+
+### Types de contrats
+
+- CDD, CDI, contrat d’apprentissage
+- Travail à domicile (salarié)
+- Mandat (indépendant) : vérifier le statut fiscal ### Temps de travail
+- Max 50h/semaine
+- Pauses obligatoires selon durée
+- Heures supplémentaires régies par CO et LTr
+- 4 semaines de vacances min.
+- Travail de nuit et le dimanche interdit sauf dérogation
+
+### Piquet
+
+- Disponibilité hors horaires
+- Max. 1 week-end ou 7 nuits consécutives par mois
+
+## Droit d’auteur
+
+### Principes
+
+- Œuvre originale protégée automatiquement
+- Auteur présumé être le créateur
+- Aucun dépôt formel requis
+
+### Droits
+
+- **Patrimoniaux** : économiques, cessibles, limités dans le temps
+- **Moraux** : inaliénables, perpétuels
+
+### Logiciels
+
+- Protégés par la LDA (art. 17)
+- **Licences commerciales** : pas d’accès au code source
+- **Open source** : auteur conserve ses droits, mais libre usage (BSD, GPL)
+
+## Protection de la sphère privée
+
+### En recrutement et en entreprise
+- Droit d’accès et de rectification au dossier
+- Obligation de détruire les documents de candidature sans consentement
+- Harcèlement interdit : prévention à la charge de l’employeur
+
+### Surveillance
+
+- Acceptée sous conditions (proportionnalité, but légitime)
+- Espionnage logiciel : interdit
+- Caméras, mails, appels : usage proportionné et ponctuel
+
+## Loi sur la protection des données (LPD)
+
+### Définitions
+
+- **Donnée personnelle** : toute info liée à une personne identifiable
+- **Donnée sensible** : santé, religion, opinions, biométrie, etc.
+- **Traitement** : toute opération sur des données
+- **Responsable du traitement (RT)** : décide du but et des moyens
+- **Sous-traitant** : agit pour le compte du RT
+
+### Conditions d’application
+- Données de personnes physiques
+- Traitement par une personne privée ou organe fédéral
+- Exclusions : usage personnel, immunité, procédure judiciaire, etc.
+
+### Principes
+- Licéité, bonne foi, proportionnalité
+- But défini et reconnaissable
+- Exactitude des données
+- Sécurité technique et organisationnelle
+- Annonce des violations (art. 24 LPD)
+
+### Motifs justificatifs
+- Consentement
+- Intérêt prépondérant
+- Base légale
+
+### Étapes du traitement
+
+1. **Collecte** : transparence, information, analyse d’impact
+2. **Stockage** : durée, journalisation, respect de la proportionnalité
+3. **Exploitation** : respect du but
+4. **Communication** : conditions strictes, attention aux transferts à l’étranger
+5. **Nouveaux droits** : notification, décisions automatisées, accès renforcé
+
+## LPD vs RGPD
+
+### Portée et philosophie
+
+| Aspect                  | LPD (Suisse)                               | RGPD (Union européenne)                                                |
+| ----------------------- | ------------------------------------------ | ---------------------------------------------------------------------- |
+| Objectif principal      | Protection de la **personnalité**          | Protection des **droits fondamentaux**                                 |
+| Philosophie             | Approche basée sur la **proportionnalité** | Approche **rigide et documentée**, centrée sur la preuve de conformité |
+| Niveau de détail requis | Souple, laisse place à l’auto-évaluation   | Très structuré, impose des obligations précises et formelles           |
+
+### Consentement
+
+| Aspect                   | LPD                                                  | RGPD                                                  |
+| ------------------------ | ---------------------------------------------------- | ----------------------------------------------------- |
+| Consentement obligatoire | Pas toujours nécessaire (ex. : intérêt prépondérant) | Souvent requis, doit être libre, éclairé et explicite |
+| Données sensibles        | Consentement **exprès** requis                       | Consentement **explicite** requis (art. 9)            |
+
+### Territorialité
+
+| Aspect               | LPD                                                | RGPD                                                                       |
+| -------------------- | -------------------------------------------------- | -------------------------------------------------------------------------- |
+| Application          | Traitement en Suisse ou ayant des effets en Suisse | Traitement ciblant explicitement des résidents de l’UE                     |
+| Extra-territorialité | Moins étendue                                      | Très large si ciblage d’un résident de l’UE (même si traitement en Suisse) |
+
+### Responsabilité et documentation
+
+| Aspect                      | LPD                                                        | RGPD                                                            |
+| --------------------------- | ---------------------------------------------------------- | --------------------------------------------------------------- |
+| Documentation               | Registre de traitement requis uniquement dans certains cas | Obligatoire pour tous les traitements, sauf exceptions limitées |
+| Privacy by Design / Default | Requis explicitement dans la nouvelle LPD                  | Requis également par le RGPD                                    |
+| Délégué à la protection     | Pas obligatoire                                            | Recommandé, parfois obligatoire                                 |
+
+### Sanctions et autorité
+
+| Aspect              | LPD                                                         | RGPD                                                                 |
+| ------------------- | ----------------------------------------------------------- | -------------------------------------------------------------------- |
+| Sanctions           | Jusqu’à 250’000 CHF (personnes physiques uniquement)        | Jusqu’à 20M€ ou 4% du chiffre d’affaires mondial (personnes morales) |
+| Cible des sanctions | Personne **physique** ayant violé intentionnellement la LPD | **Entreprise ou entité juridique** responsable                       |
+| Autorité compétente | Préposé fédéral à la protection des données (PFPDT)         | CNIL (France), EDPS (UE), etc. selon l’État membre                   |
+
+> En résumé : le RGPD est plus contraignant, universel et formel. La LPD est plus souple, axée sur la proportionnalité, mais reste sérieuse dans les principes à respecter.
+
+### Ressources utiles
+- [Fedlex (recherche de lois)](https://www.fedlex.admin.ch/fr/home)
+- [Zefix (registre du commerce)](https://zefix.ch/)
+- [Bon à savoir](https://www.bonasavoir.ch/)
